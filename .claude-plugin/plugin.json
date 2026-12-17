@@ -1,0 +1,12 @@
+{
+  "name": "animated-chart-video",
+  "version": "0.1.0",
+  "description": "Make an animated chart video from a CSV.",
+  "author": {
+    "name": "PalmerFly",
+    "url": "https://github.com/PalmerFly"
+  },
+  "homepage": "https://github.com/PalmerFly/hyperframes-animated-chart-video-skill",
+  "repository": "https://github.com/PalmerFly/hyperframes-animated-chart-video-skill",
+  "license": "MIT"
+}

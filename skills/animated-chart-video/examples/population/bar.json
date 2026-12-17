@@ -1,0 +1,11 @@
+{
+  "type": "bar",
+  "data": "data.csv",
+  "x": "Country",
+  "y": "Millions",
+  "format": "9:16",
+  "title": "India has the most people in the world",
+  "subtitle": "Population in 2023, millions",
+  "source": "UN and others, via Our World in Data",
+  "decimals": 1
+}

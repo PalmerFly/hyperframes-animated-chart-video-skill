@@ -1,0 +1,18 @@
+{
+  "type": "line",
+  "data": "../internet-users/data.csv",
+  "x": "Year",
+  "series": [
+    "Spain",
+    "Brazil",
+    "India",
+    "Nigeria"
+  ],
+  "title": "Brazil went online faster than India",
+  "subtitle": "People using the internet, % of population",
+  "source": "ITU via World Bank (2026), processed by Our World in Data",
+  "highlight": "Brazil",
+  "decimals": 1,
+  "suffix": "%",
+  "seconds": 5
+}

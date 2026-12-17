@@ -1,0 +1,15 @@
+{
+  "name": "hyperframes-animated-chart-video-skill",
+  "description": "Make an animated chart video from a CSV.",
+  "owner": {
+    "name": "PalmerFly",
+    "url": "https://github.com/PalmerFly"
+  },
+  "plugins": [
+    {
+      "name": "animated-chart-video",
+      "source": "./",
+      "description": "Make an animated chart video from a CSV."
+    }
+  ]
+}

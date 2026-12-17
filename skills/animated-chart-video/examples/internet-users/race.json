@@ -1,0 +1,12 @@
+{
+  "type": "race",
+  "data": "data.csv",
+  "x": "Year",
+  "title": "How eight countries came online",
+  "subtitle": "People using the internet, % of population",
+  "source": "ITU via World Bank (2026), processed by Our World in Data",
+  "highlight": "South Korea",
+  "decimals": 1,
+  "suffix": "%",
+  "seconds": 14
+}
