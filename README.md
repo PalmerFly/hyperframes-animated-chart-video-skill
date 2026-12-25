@@ -8,6 +8,12 @@ Chart videos from a CSV file.
 npx skills add PalmerFly/hyperframes-animated-chart-video-skill
 ```
 
+Or from npm, in your project's folder:
+
+```bash
+npx hyperframes-animated-chart-video
+```
+
 Or inside Claude Code:
 
 ```
